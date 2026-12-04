@@ -958,6 +958,25 @@ Icon: https://tsangbaby.github.io/Icon/Galaxy.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
 Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64
+Version: 0.9.6
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3260
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64/com.tsangbaby.galaxy_0.9.6_iphoneos-arm64_8c5c801f35d93c9fdade7a73a185ee4d69e4b29a8f74eb5e0eea49fc1309ed3b.deb
+Size: 721670
+MD5sum: 06abf7f30d9da8db3fcc33a62060adff
+SHA1: 74670fbf514cbaa985784cd88742d4e41e22d70f
+SHA256: 8c5c801f35d93c9fdade7a73a185ee4d69e4b29a8f74eb5e0eea49fc1309ed3b
+SHA512: f745ba1d0bf5b277de50fa3dd066b51f643d77d363152d41f9dd2e1594b936d79452157cfac09e71b44264591a21bb2432f1ccfc3ba7cec26a2837b3e4fa3ced
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
 Architecture: iphoneos-arm64e
 Version: 0.2.3
 Section: Tweaks
@@ -1122,6 +1141,25 @@ MD5sum: b6962338bfa3432800465efc8e2b1890
 SHA1: a434e47de03905712bbebff09f900be4a79a1bb9
 SHA256: 90f6e4f710fa491881157f24730326ee129e0ff7bf7952288b2b3e02263c1f9c
 SHA512: a1b5723ab6aca9c0bc5754ac36cf05830bffb31f46a9a247eb3bc8ddd176e05ff60f7ccbe7273d3894788ea2c5bb339dee932cafa3e9c6a644989597550b8458
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64e
+Version: 0.9.6
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3260
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64e/com.tsangbaby.galaxy_0.9.6_iphoneos-arm64e_2caff4e0e7ec752f40d6dc0740a5b8e0776986c0158dfe8b538b415bef381f94.deb
+Size: 721418
+MD5sum: b8487691f8df0d00d1e0ed54db95e830
+SHA1: b2afd4e2d68741481eff7bfaeae2fd77f3c09085
+SHA256: 2caff4e0e7ec752f40d6dc0740a5b8e0776986c0158dfe8b538b415bef381f94
+SHA512: 637d43c231048634f4134705b11a4486d69570759f1c1b53bc993d74e30deabf16c2e47e46b228bf7bd06c2e52d1b3116bb0c4fc8fd5f7d8004937de40f1e736
 Description: Independent circular app launcher for iOS 15 and later.
 Name: Galaxy
 Author: Tsangbaby
@@ -1320,6 +1358,26 @@ SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depictio
 Icon: https://tsangbaby.github.io/Icon/PP.png
 
 Package: com.tsangbaby.pp
+Architecture: iphoneos-arm64
+Version: 1.1.4
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 552
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Filename: debs/iphoneos-arm64/com.tsangbaby.pp_1.1.4_iphoneos-arm64_1a00fb5f985fedc8c677571cb6610173a38cea079eeeff44c0c146f6c8496154.deb
+Size: 104402
+MD5sum: e612a59f83334094549e05bccc4f5641
+SHA1: fa21bdfd9d666d817970f49830bf09ec6a132c90
+SHA256: 1a00fb5f985fedc8c677571cb6610173a38cea079eeeff44c0c146f6c8496154
+SHA512: c0360588c1d09d2d95ca0bc3faaa7ec0bc080e661f05479d10550b2803485cb12e6ac63b3a9720e3fc103187d119dc520fe654fd89a5d947857c46bbb86595cd
+Description: Beautiful battery but pp.
+Name: PP Battery
+Author: Tsangbaby
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+
+Package: com.tsangbaby.pp
 Architecture: iphoneos-arm64e
 Version: 1.0.5
 Section: Tweaks
@@ -1393,6 +1451,26 @@ MD5sum: 24728003f1b5f950cd20070c2292e756
 SHA1: 41b97607a29c58747ded9ea5bff25c8356f2dcbd
 SHA256: c43ac30431d90a77df6970b794362d45db886a21537d2d62265aa004ccefd5ad
 SHA512: 0ca20a9cb6d940501838af51a5db3eec4f63f49ac211ee0140914a1053f4871787d5a137a0d09d84c1793bd85d52324f7cdf17d11f762a5add23452ceb3b4ca8
+Description: Beautiful battery but pp.
+Name: PP Battery
+Author: Tsangbaby
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+
+Package: com.tsangbaby.pp
+Architecture: iphoneos-arm64e
+Version: 1.1.4
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 552
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Filename: debs/iphoneos-arm64e/com.tsangbaby.pp_1.1.4_iphoneos-arm64e_8dc81bc65e27e4c613cb8608d3a9968882f9d2e9e851d0d0c028d51576abc97e.deb
+Size: 102908
+MD5sum: 5a38c8a72a38a15fbb4695541d1b7e9b
+SHA1: 98170338d25dc392fd72bfd07af6ff89e18ff601
+SHA256: 8dc81bc65e27e4c613cb8608d3a9968882f9d2e9e851d0d0c028d51576abc97e
+SHA512: 2cc001233754925ae955f12e5e4e7945288edf136b076cea1f7f3cf40b1de905795d21a47cdeb7bf0a367cc5bcec4984cff2501c5aeb60ecdb295180426d34ec
 Description: Beautiful battery but pp.
 Name: PP Battery
 Author: Tsangbaby
