@@ -1638,6 +1638,29 @@ SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/d
 Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
 
 Package: com.tsangbaby.pulloverx
+Architecture: iphoneos-arm64
+Version: 2.5.8
+Priority: optional
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Filename: debs/iphoneos-arm64/com.tsangbaby.pulloverx_2.5.8_iphoneos-arm64_5ff37f784bc6b2b0dbf8e40b6702c162ffd747e31f05e991fabac4dc26ae0f4e.deb
+Size: 745180
+MD5sum: d0cd831daf0ea13d5704e4d34fba7ef5
+SHA1: 81428d4b37fa87f71745e20e82a0fe93cc6d76c4
+SHA256: 5ff37f784bc6b2b0dbf8e40b6702c162ffd747e31f05e991fabac4dc26ae0f4e
+SHA512: d46c21b0d5fcecae6312df69d62d7c9e16f97965aed0440589fbe75745f29f40a428830a2fa2609d9e94cd28418366bfaffa4e3967db2d1936ac0749035a0079
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+
+Package: com.tsangbaby.pulloverx
 Architecture: iphoneos-arm64e
 Version: 2.0.5
 Priority: optional
@@ -1835,6 +1858,29 @@ MD5sum: af79e56b2e62136dc71ab12135e6b37e
 SHA1: 5c8be99dff7fd4fe6e867ada38cd4f4fb0ec7f16
 SHA256: eef9e9dc41f7ed74b28022d8d7ba9be54a2e5f0beaffef4d3fe1dfb46e5fc804
 SHA512: 7a29a0ea811dc6c1777888081c38cfcf9790cf4717235bff6d0a1f1fbe7e8e4c72f3070863d3946c93532f8bc2ef2469717628b25f2d279d5af2efdcd32c3a81
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+
+Package: com.tsangbaby.pulloverx
+Architecture: iphoneos-arm64e
+Version: 2.5.8
+Priority: optional
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Filename: debs/iphoneos-arm64e/com.tsangbaby.pulloverx_2.5.8_iphoneos-arm64e_c5a5d85795908d0278cd86f6934537eb88868b2b0fb7f560ef2a2eedd3b7c789.deb
+Size: 744164
+MD5sum: b2165d50a1d64266c2ebe6400e65478c
+SHA1: e469e5991c6c8d89aafa55753b24d5b1c98904e5
+SHA256: c5a5d85795908d0278cd86f6934537eb88868b2b0fb7f560ef2a2eedd3b7c789
+SHA512: 14b2f9e6b985799060b37b8e35cc2b29eee6e041942d2c183790fbd380a2ed63df55dbbeaeb62e85c35d741547ee59ca744771258e332c4b97fef95b9ab18b51
 Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
 Name: PullOver X
 Author: Tsangbaby
