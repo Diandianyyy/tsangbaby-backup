@@ -1378,6 +1378,26 @@ SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depictio
 Icon: https://tsangbaby.github.io/Icon/PP.png
 
 Package: com.tsangbaby.pp
+Architecture: iphoneos-arm64
+Version: 1.1.7
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 556
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Filename: debs/iphoneos-arm64/com.tsangbaby.pp_1.1.7_iphoneos-arm64_584022296715a0fcd38e8cfb38202e9557c4a2b03ecc5a97a16561598dc64796.deb
+Size: 107114
+MD5sum: 5e8a8315d19aecdb1cf3f820cd1a1c5a
+SHA1: 1659b76298202a6393df2d87bf9a0c07ab0f3da4
+SHA256: 584022296715a0fcd38e8cfb38202e9557c4a2b03ecc5a97a16561598dc64796
+SHA512: 9734b67134d593e5b83df9c37c0f91298c7b8aa889dc14bff5eaf26f1d9384b6fc4fc31e5d2dd8b8ae47d7e1f4a43ed2a9bc3ed144a9b2999e9a4d7d49c13d3b
+Description: Beautiful battery but pp.
+Name: PP Battery
+Author: Tsangbaby
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+
+Package: com.tsangbaby.pp
 Architecture: iphoneos-arm64e
 Version: 1.0.5
 Section: Tweaks
@@ -1471,6 +1491,26 @@ MD5sum: 5a38c8a72a38a15fbb4695541d1b7e9b
 SHA1: 98170338d25dc392fd72bfd07af6ff89e18ff601
 SHA256: 8dc81bc65e27e4c613cb8608d3a9968882f9d2e9e851d0d0c028d51576abc97e
 SHA512: 2cc001233754925ae955f12e5e4e7945288edf136b076cea1f7f3cf40b1de905795d21a47cdeb7bf0a367cc5bcec4984cff2501c5aeb60ecdb295180426d34ec
+Description: Beautiful battery but pp.
+Name: PP Battery
+Author: Tsangbaby
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+
+Package: com.tsangbaby.pp
+Architecture: iphoneos-arm64e
+Version: 1.1.7
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 556
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Filename: debs/iphoneos-arm64e/com.tsangbaby.pp_1.1.7_iphoneos-arm64e_cceae7fde9cb8a1eea963f09eda012dd73b2f9c11f7aa3217df2b7c3ce4b236c.deb
+Size: 105512
+MD5sum: f9a13eacf0b714a3ba76b5263ee5f6b7
+SHA1: fb5a1d4d5d2e13d9933746c4372daa68d7ee2d9d
+SHA256: cceae7fde9cb8a1eea963f09eda012dd73b2f9c11f7aa3217df2b7c3ce4b236c
+SHA512: 73b464092b4251ff4da25949506b6d05649a63068e3bc0c125e55a838a6593413af9ee8362b5254e102f8a06c32cf0400722828518b401f90140373a2be365ab
 Description: Beautiful battery but pp.
 Name: PP Battery
 Author: Tsangbaby
@@ -1910,6 +1950,41 @@ Author: Tsangbaby
 Icon: https://tsangbaby.github.io/Icon/RandomIconFlip.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.randomiconsflip/depiction.json
 
+Package: com.tsangbaby.reynarddefault
+Architecture: iphoneos-arm64
+Version: 0.1.1
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 204
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.tsangbaby.reynarddefault_0.1.1_iphoneos-arm64_6f1316a93df02f1b7be7432c64c08b9c2037e5dcace13191dcfdff044d6559ab.deb
+Size: 6376
+MD5sum: 249acbf0eb7a7fe15071fc02ff4ef6d8
+SHA1: bf22bf2eda8acc0bc593892b91f446f78fde42ff
+SHA256: 6f1316a93df02f1b7be7432c64c08b9c2037e5dcace13191dcfdff044d6559ab
+SHA512: 8d7b817b149467b2b4270b8679dcff336d45390aeee844bd84430617f44fdcc3d85da1047e460e0fe651ae9d7775401cc9c1abaea87cf1bb56d144108b1191f8
+Description: Open web links in Reynard instead of Safari
+Name: ReynardDefault
+Author: Tsangbaby
+
+Package: com.tsangbaby.reynarddefault
+Architecture: iphoneos-arm64e
+Version: 0.1.1
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 204
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.tsangbaby.reynarddefault_0.1.1_iphoneos-arm64e_bc6e6411b659820f2f4e0cfc9ef8cb8c5eb3e8c85c3d52d384580a02bbdaac0f.deb
+Size: 6338
+MD5sum: 6dae368448d71ff74961df9a8e86d56c
+SHA1: 33a24ab28e618746a2bb25201e17cb9e00440bd9
+SHA256: bc6e6411b659820f2f4e0cfc9ef8cb8c5eb3e8c85c3d52d384580a02bbdaac0f
+SHA512: 045dd6a097c6a422da82d4d044a431eedc74004eeca2d0067c5c498ea2c4b3729d1d6b1150f235a9f692b680b14474e17c9007688ab31a57c00970f9b4fc5298
+Description: Open web links in Reynard instead of Safari
+Name: ReynardDefault
+Author: Tsangbaby
+
 Package: com.tsangbaby.springanimation
 Architecture: iphoneos-arm64e
 Version: 0.0.2
@@ -1945,6 +2020,41 @@ SHA512: bb58b6b9b2829662114e3f2959353a40cf7b073ef97412ea270c52d0eefb9aec6f4caa37
 Description: 状态栏网速，根据SquidForce的“状态栏网速/Status BarSpeed”逆向重写，适配ios15- ios17 系统。
 Name: StatusBarSpeed
 Icon: https://tsangbaby.github.io/Icon/StatusBarSpeed.png
+Author: Tsangbaby
+
+Package: com.tsangbaby.stayput
+Architecture: iphoneos-arm64
+Version: 0.2.1
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 428
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.tsangbaby.stayput_0.2.1_iphoneos-arm64_20f3ddb59474c71cf20e0211f03eddcf40da798f1e296a7febb939e5fb977035.deb
+Size: 35544
+MD5sum: f17b23aa368c1c9b53435036aa106c76
+SHA1: 5246def52fe1f2e5399280580dd89c65ed927dde
+SHA256: 20f3ddb59474c71cf20e0211f03eddcf40da798f1e296a7febb939e5fb977035
+SHA512: 8c77835db2dc593cf66a7eaf6e9eb48941761c9faa13625aabf63ce78d45de7a99fc38435cd511c6fd0ba8ad896440a3e3f2d701481b0a3976cee156362bc9b8
+Description: The simplest, most convenient App Store update blocker out there — it beats every other one, and there are no settings to configure. Manage everything right inside the App Store (Account page → 屏蔽更新, or long-press the App Store icon). Blocked apps never show in Updates, are not counted in the badge, and are never auto-updated.
+Name: StayPut
+Author: Tsangbaby
+
+Package: com.tsangbaby.stayput
+Architecture: iphoneos-arm64e
+Version: 0.2.1
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 428
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.tsangbaby.stayput_0.2.1_iphoneos-arm64e_34a74b7995022b1ef490e3db362dd11b9a2702027675902210792ddb832451fa.deb
+Size: 35412
+MD5sum: 8571be7da65eceb84881ca425e6f48a8
+SHA1: 81e52526c1bb7bdd2b3ff09081ddaedc59515e4a
+SHA256: 34a74b7995022b1ef490e3db362dd11b9a2702027675902210792ddb832451fa
+SHA512: 895886557bd3e1fe5dafe49e3d9cc6b31572f0878030757e4bb04ea805f6aa2be6cbd8e1e7ab05ef54f80f1c0031839e7dc04a5f0d0c43233dfd9e3e6656eac6
+Description: The simplest, most convenient App Store update blocker out there — it beats every other one, and there are no settings to configure. Manage everything right inside the App Store (Account page → 屏蔽更新, or long-press the App Store icon). Blocked apps never show in Updates, are not counted in the badge, and are never auto-updated.
+Name: StayPut
 Author: Tsangbaby
 
 Package: com.tsangbaby.storeid
