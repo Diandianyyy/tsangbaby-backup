@@ -1968,6 +1968,23 @@ Name: ReynardDefault
 Author: Tsangbaby
 
 Package: com.tsangbaby.reynarddefault
+Architecture: iphoneos-arm64
+Version: 0.1.2
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 172
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64/com.tsangbaby.reynarddefault_0.1.2_iphoneos-arm64_362e3db91d48a1cfbcd282bad97146c6b97002f795bd5c947f37827e02a2edbf.deb
+Size: 6820
+MD5sum: dc99d67ef20d982087d6c2452e713cb0
+SHA1: 4ff7fe92ba20c040a0200f2c1c3a7173199f0353
+SHA256: 362e3db91d48a1cfbcd282bad97146c6b97002f795bd5c947f37827e02a2edbf
+SHA512: 20fe3a21aaf09d3ac2007a8020396567ff1f8396e5561db66ee4b6b2a98453f33f3708c00c921f23f9b2b6d9b657ea4519fdc439635902257d6f76240891cacc
+Description: Open web links in Reynard instead of Safari
+Name: ReynardDefault
+Author: Tsangbaby
+
+Package: com.tsangbaby.reynarddefault
 Architecture: iphoneos-arm64e
 Version: 0.1.1
 Section: Tweaks
@@ -1981,6 +1998,24 @@ MD5sum: 6dae368448d71ff74961df9a8e86d56c
 SHA1: 33a24ab28e618746a2bb25201e17cb9e00440bd9
 SHA256: bc6e6411b659820f2f4e0cfc9ef8cb8c5eb3e8c85c3d52d384580a02bbdaac0f
 SHA512: 045dd6a097c6a422da82d4d044a431eedc74004eeca2d0067c5c498ea2c4b3729d1d6b1150f235a9f692b680b14474e17c9007688ab31a57c00970f9b4fc5298
+Description: Open web links in Reynard instead of Safari
+Name: ReynardDefault
+Author: Tsangbaby
+
+Package: com.tsangbaby.reynarddefault
+Architecture: iphoneos-arm64e
+Version: 0.1.2
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 172
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/iphoneos-arm64e/com.tsangbaby.reynarddefault_0.1.2_iphoneos-arm64e_f8dc8602caab36c9ecb0e6ff4155afb90e8de6c209863d0e0d51e3a5736bce39.deb
+Size: 6808
+MD5sum: 82b62ee3a2918700279d991847f7a14f
+SHA1: 09975d51b02de2c405f70ad9ddf11234ba162e68
+SHA256: f8dc8602caab36c9ecb0e6ff4155afb90e8de6c209863d0e0d51e3a5736bce39
+SHA512: 9e8c21151db006010e7c120bb85e679cc99a0864f955cd862152ee0ec43fd562134456cad2c2bcae4059e367035231f184006de89f34bcbb96ce66dc22da4ea4
 Description: Open web links in Reynard instead of Safari
 Name: ReynardDefault
 Author: Tsangbaby
