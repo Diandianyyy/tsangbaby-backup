@@ -1320,6 +1320,25 @@ Icon: https://tsangbaby.github.io/Icon/Galaxy.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
 Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64
+Version: 1.3.6
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3652
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64/com.tsangbaby.galaxy_1.3.6_iphoneos-arm64_a5c1a00c235a45e71b6e671aded5d75b15676f0edb80548721bc98831534f12b.deb
+Size: 1011486
+MD5sum: 806eeb3d86de4cbf437c1edf8fe70593
+SHA1: 6ed3066e852acd2985601367cb36f0fa7a724f71
+SHA256: a5c1a00c235a45e71b6e671aded5d75b15676f0edb80548721bc98831534f12b
+SHA512: 42352472ea085deb39385b4a271771181dd194b1456f53e8cd85929d48a9913492fcf390c7cae6845a1aaf04df69bb00962271a552765e2d8f806e6117b46661
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
 Architecture: iphoneos-arm64e
 Version: 0.2.3
 Section: Tweaks
@@ -1636,6 +1655,25 @@ MD5sum: 1d8ec971922a676bb456b35c60a11c0a
 SHA1: a9670388d6cb87281a052da74151c03bfaaa8758
 SHA256: ad4af6155e441ebe4528f690140d4d5a61db82fd4ead49ead2843486cbf6348c
 SHA512: 2d821a7f3ec00f2ebc40949ec36b458c368c1426afa472791e44f3aaa14b1ba785f28ef64c5979b533d7e05d9c1b8cc864a3b2586da346566e1e31dcd6542d6c
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64e
+Version: 1.3.6
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3652
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64e/com.tsangbaby.galaxy_1.3.6_iphoneos-arm64e_b75cecb2cb0b1b599deb91c753effd404675cf27e5902e8709ce13fca4659cf4.deb
+Size: 1011214
+MD5sum: 7fb5ae23fc9bd37183c8fd47c9b86264
+SHA1: d78aa9fa0864267761060fa90c3053e1adfdb256
+SHA256: b75cecb2cb0b1b599deb91c753effd404675cf27e5902e8709ce13fca4659cf4
+SHA512: e05e76cd3ce602d5da674f864dbc2ca697e18343303a57782fb5b412c841a03539a49d1bd09192dba24575a13784d4639169d624a24e1f6df4839f3dfbb085ee
 Description: Independent circular app launcher for iOS 15 and later.
 Name: Galaxy
 Author: Tsangbaby
