@@ -1812,6 +1812,27 @@ Icon: https://tsangbaby.github.io/Icon/Lucent.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.lucent/depiction.json
 
 Package: com.tsangbaby.lucent
+Architecture: iphoneos-arm64
+Version: 0.6.6
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64/com.tsangbaby.lucent_0.6.6_iphoneos-arm64_5a460773505486ede9aaeec60bba50fb250c0e5f5922528bb04b9161f1f6bc4c.deb
+Size: 110180
+MD5sum: 7b872c995f9e7c9e10f60ecd69d4ad83
+SHA1: a4043487c515efe9d79a0fa4012ed7bb58707605
+SHA256: 5a460773505486ede9aaeec60bba50fb250c0e5f5922528bb04b9161f1f6bc4c
+SHA512: 320fb858a726c89077510a7b9863e9a4278684b8e99aba479379f471d9b95680d3c2a4f66cca6740f44363f521dcd78f552c56eac594c64b26a1a0680f6cbf25
+Description: iPhone 悬浮 Dock + 液态玻璃外观，适配 iOS 15–17（RootHide / Rootless）。
+ - 打开 iPad 样式悬浮 Dock，显示最近使用，App 内上滑呼出
+ - Dock、文件夹、通知换成实时液态玻璃，参数可调
+ - 可选陀螺仪高光
+Name: Lucent
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Lucent.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.lucent/depiction.json
+
+Package: com.tsangbaby.lucent
 Architecture: iphoneos-arm64e
 Version: 0.6.1
 Section: Tweaks
@@ -1823,6 +1844,27 @@ MD5sum: 5eac9563c8f9a3a7ab383c1a0dc422ec
 SHA1: 06e94938fba9755e648201e5628fa8b505b361ca
 SHA256: c638c389ddcf8a24a8574e7e81e852fefdd803c067d52cc1d8f7fbad660365a5
 SHA512: cc29e38b3e7e877cd421b09789afde014e7f2acae527dd0dc4557d48209f2e851614f530e40e5717f6d99a9f7873ae63432e928ec14a096ce2f672c9e6d86f97
+Description: iPhone 悬浮 Dock + 液态玻璃外观，适配 iOS 15–17（RootHide / Rootless）。
+ - 打开 iPad 样式悬浮 Dock，显示最近使用，App 内上滑呼出
+ - Dock、文件夹、通知换成实时液态玻璃，参数可调
+ - 可选陀螺仪高光
+Name: Lucent
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Lucent.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.lucent/depiction.json
+
+Package: com.tsangbaby.lucent
+Architecture: iphoneos-arm64e
+Version: 0.6.6
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iphoneos-arm64e/com.tsangbaby.lucent_0.6.6_iphoneos-arm64e_677a94e9126f4faeae01b9653067895aa783254d350e98deec8f5bdcab171694.deb
+Size: 110336
+MD5sum: c1b169841a19da9a65e57d60f141a18f
+SHA1: 094f3b7fdd7af6fecd7ab30d244de761fd792c49
+SHA256: 677a94e9126f4faeae01b9653067895aa783254d350e98deec8f5bdcab171694
+SHA512: 00097b0d2f3e67ec3eb55bcf2296e2d37c7406daaa66e8b6d966380bebc40972ff1cd4efb2b009ac0584c1f8ebee62d03015f85263d3ad3493daa1b7b8351224
 Description: iPhone 悬浮 Dock + 液态玻璃外观，适配 iOS 15–17（RootHide / Rootless）。
  - 打开 iPad 样式悬浮 Dock，显示最近使用，App 内上滑呼出
  - Dock、文件夹、通知换成实时液态玻璃，参数可调
@@ -2883,6 +2925,25 @@ Description: 主屏蹦迪：让主屏图标站起来打篮球、跳椅子舞和�
  主屏空白处双指双击开始，跳舞时单击停止，长按打开设置。
 Name: SpringDance
 Author: Tsangbaby
+
+Package: com.tsangbaby.statusbar27
+Architecture: iphoneos-arm64e
+Version: 0.1.11
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 564
+Depends: firmware (>= 15.0), firmware (<< 17.0), ellekit | mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.tsangbaby.statusbar27_0.1.11_iphoneos-arm64e_0c08530cf8d45a210ee9c51246302e0e17a2ba462ba3ad1c93f70e158885ddbf.deb
+Size: 89424
+MD5sum: 8c103cf463dbef4014bfa82848fd0627
+SHA1: 2c630febda8e041a49d3fe0d60148befb643ad4d
+SHA256: 0c08530cf8d45a210ee9c51246302e0e17a2ba462ba3ad1c93f70e158885ddbf
+SHA512: 36a0f95457868a2e5776de075328b50570e88246c984b3ba1a6f412b8a9c3b63ff4cb76ca9edd672b97a2aa33efee3ea2ed89e6f5634535ed60cd10c541bed62
+Description: iOS 27 style signal, Wi-Fi and battery icons for iOS 15-16 (RootHide).
+Name: StatusBar27 (iOS 15-16)
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/StatusBar27.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.statusbar27/depiction.json
 
 Package: com.tsangbaby.statusbarspeed
 Architecture: iphoneos-arm64e
